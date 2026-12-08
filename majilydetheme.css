@@ -136,18 +136,18 @@ a {
 }
 
 .description{
-    font-size: 25px;
+    font-size: 21px;
 }
 
 .post-wrapper{
     text-align: start;
-    font-size: 25px;
+    font-size: 21px;
 }
 
 .post .post-content .p-name,
 .post .post-content .title{
     font-family: "Ink-Regular";
-    font-size: 35px;
+    font-size: 30px;
 }
 
 .post .inline-meta.post-extra{
@@ -468,7 +468,7 @@ a:hover{
                     text-align: center;
                     line-height: 0.9;
 
-                    font-size: 20px;
+                    font-size: 17px;
                     color: var(--majilyde-highlight-colour);
 
                     border-color: var(--majilyde-accent-colour) !important;
