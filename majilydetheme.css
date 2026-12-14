@@ -501,24 +501,28 @@ a:hover{
 .tag-MajiLyde--Illustration .main,
 .tag-MajiLyde--Sketch .main {
     max-width: 100%;
-    gap: 20px;
-    grid-template-columns: 1fr 1fr 1fr;
-    display: grid;
-    padding: 10px 0px 20px 0;
+    display: block;
+    column-count: 3;
+    column-gap: 20px;
 }
+    .tag-MajiLyde--Art .main article,
+    .tag-MajiLyde--Illustration .main article,
+    .tag-MajiLyde--Sketch .main article {
+        margin-bottom: 20px;
+    }
 
 @media (max-width: 768px) {
     .tag-MajiLyde--Art .main,
     .tag-MajiLyde--Illustration .main,
     .tag-MajiLyde--Sketch .main {
-        grid-template-columns: repeat(2, 1fr);
+        column-count: 2;
     }
 }
 @media (max-width: 480px) {
     .tag-MajiLyde--Art .main,
     .tag-MajiLyde--Illustration .main,
     .tag-MajiLyde--Sketch .main {
-        grid-template-columns: 1fr;
+        column-count: 1;
     }
 }
 
